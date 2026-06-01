@@ -63,26 +63,3 @@ The Gradio interface will launch in your browser.
 ├── README.md
 └── ...
 ```
-## Newsletter
-
-<div align="left">
-
-[![Subscribe to AwesomeNeuron Newsletter](https://raw.githubusercontent.com/analyticalrohit/analyticalrohit/5ab83e498b11eefe57c91bc4f4cac10414276920/assets/subscribe_button.svg)](https://awesomeneuron.substack.com/)
-
-</div>
-
-<div style="text-align: left;">
-📌 Join 1500+ ML enthusiasts and professionals from 90 countries.<br>
-✅ Learn AI for FREE with visuals, easy-to-follow insights.<br>
-✅ Get cutting-edge topics like GenAI, RAGs, and LLMs in your inbox every week.
-</div>
-<br>
-<div style="text-align: left;">
-    <a href="https://awesomeneuron.substack.com/">
-        <img src="https://raw.githubusercontent.com/analyticalrohit/analyticalrohit/refs/heads/main/assets/awesomeneuron_logo.png" alt="AwesomeNeuron Newsletter">
-</div>
-<p align="center">
-  <a href="https://awesomeneuron.substack.com/">
-    <img src="https://raw.githubusercontent.com/analyticalrohit/analyticalrohit/refs/heads/main/assets/awesomeneuron_blog.gif" alt="AwesomeNeuron Newsletter">
-  </a>
-</p>
